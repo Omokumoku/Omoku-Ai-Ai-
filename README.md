@@ -1,2 +1,0 @@
-# Omoku-Ai-Ai-
-Ai
